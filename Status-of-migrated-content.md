@@ -1,18 +1,18 @@
 For MVP this is the overview of content that has been migrated:
 
 ##root##
-###index.rst [PENDING]###
-0 / 500 words have been merged - 500 words left
+###index.rst [DONE]###
+500 / 500 words have been merged - 0 words left
 
-###quick_intro_pt1.rst [PENDING]###
-0 / 3293 words have been merged - words left
+###quick_intro_pt1.rst [DONE]###
+3293 / 3293 words have been merged - 0 words left
 
 ##cookbooks##
-###cookbooks/1.symfony2_integration.rst [PENDING]###
-0 / 671 words have been merged - 671 words left
+###cookbooks/1.symfony2_integration.rst [DONE]###
+671 / 671 words have been merged - 0 words left
 
-###cookbooks/context_communication.rst [PENDING]###
-0 / 158 words have been merged - 158 words left
+###cookbooks/context_communication.rst [DONE]###
+158 / 158 words have been merged - 0 words left
 
 ##guides##
 ###guides/1.gherkin.rst [DONE]###
