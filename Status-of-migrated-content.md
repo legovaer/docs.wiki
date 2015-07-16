@@ -15,11 +15,8 @@ For MVP this is the overview of content that has been migrated:
 0 / 158 words have been merged - 158 words left
 
 ##guides##
-###guides/1.gherkin.rst [PENDING]###
-2574 / 2704 words have been merged - 130 words left
-
-**Todo**
-* Gherkin in Many Languages (entire section)
+###guides/1.gherkin.rst [DONE]###
+2704 / 2704 words have been merged - 0 words left
 
 ###guides/2.definitions.rst [DONE]###
 3462 / 3462 words have been merged - 0 words left
